@@ -22,7 +22,6 @@ This repository contains the code, outputs, documentation, and presentation slid
 ├── Link_Analysis.ipynb               # Task Group 2: 400m spatial graph, graph algorithms & GraphSAGE GNN
 ├── slides.pdf                        # Summary presentation slides
 ├── requirements.txt                  # Pinned CPU-compatible Python dependencies
-├── .gitignore                        # Excludes local checkpoints and cache files
 └── README.md                         # Setup and execution instructions
 ```
 
