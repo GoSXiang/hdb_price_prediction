@@ -20,7 +20,7 @@ This repository contains the code, outputs, documentation, and presentation slid
 │       
 ├── Model_Prediction.ipynb            # Task Group 1: EDA, OneMap geocoding, Ridge Regression & policy insights
 ├── Link_Analysis.ipynb               # Task Group 2: 400m spatial graph, graph algorithms & GraphSAGE GNN
-├── presentation_slides.pdf           # Summary presentation slides
+├── slides.pdf                        # Summary presentation slides
 ├── requirements.txt                  # Pinned CPU-compatible Python dependencies
 ├── .gitignore                        # Excludes local checkpoints and cache files
 └── README.md                         # Setup and execution instructions
@@ -32,8 +32,8 @@ This repository contains the code, outputs, documentation, and presentation slid
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com<YOUR_USERNAME>/<YOUR_REPO_NAME>.git
-   cd <YOUR_REPO_NAME>
+   git clone https://github.com/GoSXiang/hdb_price_prediction.git
+   cd hdb_price_prediction
    ```
 
 2. **Create and activate a Python virtual environment:**
