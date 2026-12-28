@@ -50,7 +50,7 @@ This repository contains the code, outputs, documentation, and presentation slid
 
 3. **Install required CPU dependencies:**
    ```bash
-   pip install --upgrade pip
+   python -m pip install --upgrade pip
    pip install -r requirements.txt
    ```
 
